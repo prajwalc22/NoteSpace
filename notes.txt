@@ -1,0 +1,1 @@
+An chrome extension that will take an image and convert it into a file format say pdf and also could compress it within the desired limit.
